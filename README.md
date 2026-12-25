@@ -4,10 +4,9 @@ A personal front-end project exploring CSS color values, gradients, transparency
 
 ## 🎨 Preview
 
-<img width="1282" height="1001" alt="image" src="https://github.com/user-attachments/assets/fe4ff37f-f085-4e1d-936e-04c87e9db013" />
+<img width="500" alt="CSS Color Markers Preview" src="https://github.com" />
 
 
-> *(Catatan: Kamu bisa mengganti bagian ini dengan screenshot hasil tampilan spidolmu, atau hapus bagian Preview ini jika belum ingin menambahkan gambar).*
 
 ## ✨ Key Highlights & Styling Techniques
 
